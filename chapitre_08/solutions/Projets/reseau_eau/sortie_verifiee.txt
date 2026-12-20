@@ -1,0 +1,20 @@
+Conduite   débit nominal (L/s)   débit +40 % (L/s)
+0 -> 1           21.485159           30.079223
+0 -> 2           15.514841           21.720777
+1 -> 2            2.263550            3.168970
+1 -> 3            7.221609           10.110253
+2 -> 3            7.778391           10.889747
+Nœud   H - z nominal (m)       H - z à +40 % (m)
+  1           23.721555           17.694247
+  2           20.509879           14.279362
+  3           24.486042           17.272642
+Résidu adimensionné nominal  = 1.97e-15
+Résidu adimensionné +40 %    = 1.52e-15
+Défaut de débit global       = 0.00e+00 m³/s
+Défaut du bilan de puissance = 1.73e-11 W
+Écart maximal à 1.4*q_nom    = 2.34e-16 m³/s
+Charge minimale de source    = 40.720638 m
+Charge à ajouter             = 5.720638 m
+Puissance électrique ajoutée = 3.875984 kW
+Minimum de H - z corrigé     = 20.000000 m
+Écart de débit à H0 accru    = 4.55e-17 m³/s

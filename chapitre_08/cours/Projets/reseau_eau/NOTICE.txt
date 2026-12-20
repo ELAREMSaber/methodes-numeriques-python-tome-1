@@ -1,0 +1,28 @@
+PROJET P3. RENFORCEMENT D'UN RÉSEAU D'EAU
+
+Tous les paramètres des deux CSV sont SYNTHÉTIQUES. Le script
+generer_donnees.py construit la topologie, les caractéristiques des cinq
+conduites, les altitudes et les demandes. Ces données ne décrivent pas un
+réseau réel et ne constituent pas un dimensionnement de chantier.
+
+conduites.csv : amont et aval sont les indices des nœuds ; longueur_m est
+en mètres, diametre_m en mètres, f_Darcy est le facteur de Darcy sans unité
+(et non le facteur de Fanning). Les orientations fixent le signe des débits.
+demandes.csv : noeud, altitude_m en mètres par rapport au même repère, et
+demande_L_s en litres par seconde. Convertir ces demandes en m3/s.
+
+Le nœud 0 impose une charge piézométrique H0 = 35 m. Les trois demandes
+sont positives et fixées. Le scénario de pointe les multiplie toutes par
+1,4. La condition contractuelle est H_i - z_i >= 20 m ; il ne s'agit pas
+d'une norme réglementaire. Le rendement du surpresseur vaut 0,75.
+
+Modèle : régime permanent, eau incompressible (rho = 1000 kg/m3),
+g = 9,81 m/s2, pertes singulières négligées. Les facteurs de Darcy sont
+figés : leur éventuelle dépendance au nombre de Reynolds n'est pas étudiée.
+Les pertes de charge sont r*q*abs(q), avec
+r = 8*f*L/(g*pi**2*D**5).
+
+Pour régénérer les données dans une copie de ce dossier, lancer
+    python generer_donnees.py
+
+Référence de modélisation : USEPA, EPANET 2.2 User Manual (2020), chapitre 3.

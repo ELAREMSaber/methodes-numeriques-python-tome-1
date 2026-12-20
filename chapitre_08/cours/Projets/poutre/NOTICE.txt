@@ -1,0 +1,33 @@
+PROJET P4. RIGIDITÉ ET CHARGE D'UNE POUTRE
+
+mesures_fleche.csv contient neuf positions et trois campagnes SYNTHÉTIQUES
+sous des charges uniformes de 20, 40 et 60 N/m. La dernière campagne est
+réservée au contrôle ; elle ne sert pas à identifier la rigidité.
+
+Colonnes : position_m en mètres, fleche_20_mm, fleche_40_mm et fleche_60_mm
+en millimètres. Les flèches sont positives vers le bas. Les appuis simples
+sont situés à x = 0 et x = 1 m ; les positions de mesure sont intérieures.
+
+Le script generer_donnees.py utilise le modèle d'Euler–Bernoulli avec
+E = 210 GPa et I = 0,050*0,008**3/12 m4. Il ajoute un bruit uniforme borné
+par 0,012 mm, construit par le générateur explicite PCG64 avec la graine
+20261004, sur un tableau de forme (9,3), puis arrondit les flèches à six
+décimales en millimètres. Cette spécification reproduit exactement le CSV
+fourni dans l'environnement de référence.
+
+La borne de 0,012 mm est déterministe dans l'analyse ; aucun écart-type ni
+intervalle de confiance n'est utilisé dans le corrigé. Les perturbations
+réalisées restent strictement à l'intérieur de cette borne.
+
+Hypothèses : petites déformations, élasticité linéaire, section rectangulaire
+constante, largeur 0,050 m et épaisseur 0,008 m exactes dans l'exercice.
+Charges uniformes, appuis idéaux, cisaillement et poids propre additionnel
+négligés. La limite de flèche de 2,5 mm est une exigence du projet, pas une
+prescription réglementaire.
+
+L'intervalle annoncé pour E suppose ce modèle exact et ne propage que les
+bornes de mesure de flèche. Il n'inclut aucune incertitude sur l'épaisseur,
+les charges, les positions ou la qualité des appuis.
+
+Pour régénérer les données dans une copie de ce dossier, lancer
+    python generer_donnees.py

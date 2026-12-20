@@ -1,0 +1,26 @@
+PROJET P2. CAPTURE D'UN REJET URBAIN
+
+mesures_rejet.csv contient douze valeurs SYNTHÉTIQUES, construites par
+le script generer_donnees.py. Elles ne décrivent pas une rivière réelle.
+Le script fixe les nœuds d'un hydrogramme et d'un pollutogramme ; le modèle
+du projet interpole ensuite séparément le débit et la concentration entre
+ces nœuds.
+
+Colonnes : temps_h (heures depuis le début de l'épisode), debit_m3_s
+(mètres cubes par seconde), concentration_mg_L (milligrammes par litre).
+La concentration désigne un contaminant conservatif fictif. Aucune norme
+sanitaire ou environnementale n'est attachée au seuil de capture de 80 %.
+
+L'épisode dure six heures. Le débit et la concentration sont interpolés
+linéairement, séparément, entre les lignes du fichier. Leur produit n'est
+donc pas interpolé linéairement. Aucune extrapolation n'est effectuée.
+Le bassin est initialement vide et ne se vidange pas pendant la capture.
+
+Les bornes d'étalonnage portent sur deux facteurs multiplicatifs communs :
+0,95 <= k_Q <= 1,05 et 0,92 <= k_C <= 1,08. Elles ne décrivent pas un bruit
+indépendant à chaque instant. Aucun tirage aléatoire n'intervient.
+
+Pour régénérer les données dans une copie de ce dossier, lancer
+    python generer_donnees.py
+
+Les deux scripts localisent leurs fichiers par rapport à leur propre dossier.

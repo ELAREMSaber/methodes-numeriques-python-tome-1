@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+/Figures/
+chapitre_08/solutions/Projets/*/figures/

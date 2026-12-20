@@ -1,0 +1,19 @@
+Moment quadratique I        = 2.133333333e-09 m^4
+Facteur alpha               = 0.953285152
+Module identifié            = 209.800813 GPa
+Borne sur alpha             = 0.014858325
+Intervalle du module        = [206.580951 ; 213.122637] GPa
+REQM de calibration         = 0.008246 mm
+Écart maximal au contrôle   = 0.012528 mm
+Max |écart| / borne         = 0.349146
+Intervalle commun sur alpha = [0.952031 ; 0.952548]
+n    h (m)     erreur relative   erreur arrière
+ 9   0.1000       8.000000e-03       7.52e-17
+19   0.0500       2.000000e-03       9.05e-17
+39   0.0250       5.000000e-04       1.11e-16
+79   0.0125       1.250000e-04       9.88e-17
+Ordres observés : 2.0000  2.0000  2.0000
+Charge limite avec E_min    = 84.615557 N/m
+Limite après intersection   = 86.000919 N/m
+Charge retenue              = 80.0 N/m
+Majorant de la flèche       = 2.363632 mm

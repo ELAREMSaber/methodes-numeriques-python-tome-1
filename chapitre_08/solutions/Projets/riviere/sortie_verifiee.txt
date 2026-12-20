@@ -1,0 +1,11 @@
+Masse totale                 = 187.644000 kg
+Volume total                 = 3573.000 m³
+Écart au contrôle par quad   = 0.00e+00 kg
+Trapèzes sur Q*C             = 189.423000 kg
+Écart relatif des trapèzes   = 0.948072%
+Date de capture de 80 %      = 2.198533 h
+Volume nominal à stocker     = 2030.064 m³
+Part du volume intercepté    = 56.816805%
+Masse avec biais communs     = [164.000856 ; 212.788296] kg
+Volume majoré (+5 %)         = 2131.568 m³
+Bassin retenu                = 2200 m³

@@ -1,0 +1,40 @@
+PROJET P1. DU PROFIL STATIONNAIRE AU RÉSEAU THERMIQUE
+
+Les sept températures sont ARTIFICIELLES. Elles sont construites par
+le script generer_donnees.py ; elles ne proviennent pas d'une expérience.
+
+Le point d'identification est défini par x = 0,30 m, T = 30,6000 °C et
+la borne déterministe Delta_T = 0,20 K. Avec les températures nominales
+T_amb = 22 °C et T_src = 78 °C, il conduit à
+ell = 0,160120454350 m.
+
+Les six températures du profil sont obtenues aux positions
+0,05 ; 0,10 ; 0,18 ; 0,26 ; 0,36 ; 0,48 m en ajoutant au profil nominal
+les écarts imposés suivants, en kelvins :
++0,10 ; -0,12 ; +0,08 ; +0,18 ; -0,10 ; +0,04.
+Les cinq premiers points servent à la calibration ; le dernier est réservé
+au contrôle, puis utilisé pour les calculs de flux et d'énergie.
+
+profil_mesure.csv : position_m en mètres et temperature_degC en degrés
+Celsius.
+identification.csv : position_m, temperature_degC et borne_temperature_K.
+La même borne Delta_T = 0,20 K est attachée aux six mesures du profil ;
+elle ne représente ni un écart-type ni un intervalle de confiance.
+
+La barre du projet mesure 0,50 m ; elle est distincte de celle de 0,40 m
+introduite au chapitre 1. L'énergie spatiale est évaluée uniquement sur
+le segment instrumenté [0,05 ; 0,48] m. Propriétés supposées exactes et
+constantes : rho = 7800 kg/m3, cp = 500 J/(kg K), A = 1e-4 m2 et
+k = 15 W/(m K).
+
+Le réseau dynamique comporte C1 = 100 J/K, C2 = 500 J/K et P = 80 W.
+Ces valeurs ne sont pas identifiées par le profil ; le réseau n'est pas
+présenté comme une discrétisation physique de la barre. Le raccordement
+stationnaire utilise x_a = 0,05 m et x_b = 0,30 m.
+
+Pour régénérer les données dans une copie de ce dossier, lancer
+    python generer_donnees.py
+
+Le temps de franchissement est comparé à un délai de 240 s dans le modèle
+nominal seulement. Les dernières décimales et le nombre d'évaluations
+peuvent dépendre des versions des bibliothèques numériques.

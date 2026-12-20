@@ -1,0 +1,58 @@
+Mesures du profil : 6
+Calibration       : 5
+Contrôle réservé  : x = 0.48 m
+ell          = 0.160120454350 m
+|r(ell)|     = 3.98e-12 K
+itérations   = 7
+|ell-ellref| = 3.96e-14 m
+Tamb, Tsrc = 22.018105, 78.044176 °C
+rang       = 2,  cond2(M) = 2.353
+REQM       = 0.1175 K
+max |r|    = 0.1567 K
+eta_opt    = 3.81e-14
+écart id   = -0.0221 K
+écart ctrl = +0.0206 K
+x (m)   |T32-T64| (K)
+0.05    2.88e-06
+0.18    3.25e-06
+0.30    2.08e-08
+0.48    9.71e-07
+borne pour Tamb       = 0.3373 K
+borne pour Tsrc       = 0.4754 K
+borne pour prédiction = 0.2988 K
+borne pour écart ctrl = 0.4988 K
+x (m)   q_mes     q_mod,h    q_ref   (W/m²)
+0.10    2905.8    2881.0    2810.6
+0.18    1748.3    1777.2    1705.4
+0.26    1095.5    1087.7    1034.8
+0.36     611.7     597.0     554.1
+E_mes,h            = 2434.391 J
+E_mod,h - E_ref    = +49.474 J
+E_mes,h - E_mod,h  = -0.777 J
+E_mes,h - E_ref    = +48.697 J
+Ga, G12       = 9.297997, 2.469503 W/K
+T(1000 s)     = 63.017229, 30.622079 °C
+passage 30 °C = 236.582997 s
+évaluations f = 1178
+N       défaut relatif
+  75    5.29e-06
+ 150    1.34e-06
+ 300    3.35e-07
+ 600    8.38e-08
+écart max sur la grille = 7.90e-10 K
+écart sur la date      = 2.04e-08 s
+odeint / référence = 1.36e-09 K
+odeint / RK45      = 1.64e-09 K
+marge sur 240 s    = 3.417003 s
+h (s)     erreur (K)   évaluations f
+20.0     1.478e-05      100
+10.0     8.276e-07      200
+ 5.0     4.898e-08      400
+ 2.5     2.979e-09      800
+ordres : 4.16  4.08  4.04
+h_crit (arrondi) = 56.86 s
+h (s)   min Theta2 (K)   T2(480 s) (°C)
+  20            0.00             30.61
+  40            0.00             30.62
+  60           -1.97             42.36
+  80          -91.13            211.54
